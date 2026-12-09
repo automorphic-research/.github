@@ -21,7 +21,8 @@ We apply that same discipline to quantitative research infrastructure:
 
 | Repository | Scope | License | Status |
 |---|---|---|---|
-| [`pit-spine-us`](https://github.com/automorphic-research/pit-spine-us) | **`automorphic-pit`**: US equity PIT & ticker-reuse auditor CLI/CI gate, clean-room SEC EDGAR evidence builder, read-only MCP server, and reproducible data-truth report | Code: `MIT`<br>Data: `CC BY 4.0` | **v0.1 Active** |
+| [`pit-spine-us`](https://github.com/automorphic-research/pit-spine-us) | **`automorphic-pit`**: US equity PIT & ticker-reuse auditor CLI/CI gate, clean-room SEC EDGAR evidence builder, read-only MCP server, and Report #001 (DOI: [`10.5281/zenodo.25014069`](https://doi.org/10.5281/zenodo.25014069)) | Code: `MIT`<br>Data: `CC BY 4.0` | **v0.1.0 Released** |
+| [`accounting-revisions-us`](https://github.com/automorphic-research/accounting-revisions-us) | **`automorphic-revisions`**: Full-universe 15,854-issuer US SEC XBRL silent financial revision ("Little-r" vs. "Big-R") & 143,990 accounting red-flag bi-temporal ledger (`17.7 MB` Parquet on HF) | Code: `MIT`<br>Data: `CC BY 4.0` | **v0.1.0 Active** |
 
 Companion Parquet datasets (DuckDB `hf://` ready): [`huggingface.co/automorphic-research`](https://huggingface.co/automorphic-research)
 
