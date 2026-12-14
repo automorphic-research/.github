@@ -11,6 +11,7 @@
 |---|---|---|---|
 | [`pit-spine-us`](https://github.com/automorphic-research/pit-spine-us) | **`automorphic-pit`**: Fail-closed US equity PIT & ticker-reuse auditor CLI/CI gate (`automorphic-pit demo`), curated SEC EDGAR evidence builder, stdlib read-only MCP server, and Report #001 (PyPI: [`automorphic-pit`](https://pypi.org/project/automorphic-pit/) · DOI: [`10.5281/zenodo.25014068`](https://doi.org/10.5281/zenodo.25014068)) | Code: `MIT`<br>Compilation: `CC BY 4.0` | **v0.1.1 Released** |
 | [`accounting-revisions-us`](https://github.com/automorphic-research/accounting-revisions-us) | **`automorphic-revisions`**: Heuristic US SEC XBRL comparative-change & filing red-flag ledger (`15,854` filtered CIKs, `17.7 MB` Parquet preview on Hugging Face — see README for documented preview caveats & ASC 205-20 negative controls) | Code: `MIT`<br>Compilation: `CC BY 4.0` | **v0.1.0-preview** |
+| [Daily Essence](https://github.com/automorphic-research/daily-essence) | [Interactive research notes](https://automorphic-research.github.io/daily-essence/) · Reconstruct which sources were public at a given time. | MIT code | Public pilot |
 
 Companion Parquet datasets on Hugging Face: [`huggingface.co/automorphic-research`](https://huggingface.co/automorphic-research) · Homepage: [`automorphic-research.github.io`](https://automorphic-research.github.io)
 
