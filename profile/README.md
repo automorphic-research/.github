@@ -5,14 +5,11 @@
 
 ---
 
-## Start Here · 公开入口
+## Start here
+[Open Issue 002](https://automorphic-research.github.io/daily-essence/002.html) or inspect the [BLS release table](https://automorphic-research.github.io/daily-essence/payroll-vintages.csv). For September 2026, take the latest row published at or before 2026-11-06T13:30:00Z. Its 60,000 jobs clear a strict 50,000 cutoff (one match) and equal 60,000 (zero matches above it). Publication time does not establish receipt time.
 
-- **Website**: https://automorphic-research.github.io
-- **One-minute public check (Issue 002)**: https://automorphic-research.github.io/daily-essence/002.html — after trying it, share your answer and the first step that confused you in a [public GitHub issue](https://github.com/automorphic-research/daily-essence/issues/new?template=vintage-check.yml&title=002%20vintage%20check). No email or account details required beyond GitHub.
-- **Daily Essence archive**: https://automorphic-research.github.io/daily-essence/ · **RSS**: https://automorphic-research.github.io/daily-essence/feed.xml (001–004 and the interactive FOMC timeline)
-- **Public counterexamples & corrections**: open a GitHub Issue in the relevant repository; all discussion stays public.
-
----
+[Replay releases](https://github.com/automorphic-research/macro-clock-us) · [Check issuer identity](https://github.com/automorphic-research/pit-spine-us) · [Inspect SEC comparisons](https://github.com/automorphic-research/accounting-revisions-us)
+[Website](https://automorphic-research.github.io/) · [Archive](https://automorphic-research.github.io/daily-essence/) · [RSS](https://automorphic-research.github.io/daily-essence/feed.xml) · [Report a 002 discrepancy](https://github.com/automorphic-research/daily-essence/issues/new?template=vintage-check.yml)
 
 ## Flagship Repositories
 
